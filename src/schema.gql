@@ -1,0 +1,36 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+input CreateUserInput {
+  email: String!
+  name: String!
+  password: String!
+  roles: [String!]
+}
+
+type Mutation {
+  createUser(createUserInput: CreateUserInput!): User!
+  deleteUser(id: ID!): Boolean!
+  updateUser(id: ID!, updateData: UpdateUserInput!): User!
+}
+
+type Query {
+  user(id: ID!): User
+  users: [User!]!
+}
+
+input UpdateUserInput {
+  email: String
+  name: String
+  password: String
+  roles: [String!]
+}
+
+type User {
+  avatar: String
+  email: String!
+  id: ID!
+  name: String!
+  roles: [String!]!
+}
